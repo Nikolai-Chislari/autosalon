@@ -6,119 +6,101 @@
   <title>AutoDrive — Автомобили</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-black text-white min-h-screen flex flex-col">
+<body class="bg-black text-white">
 
-  <header class="bg-zinc-900 border-b border-red-600">
-    <div class="w-full px-6 md:px-16 py-4 flex flex-wrap justify-between items-center gap-4">
-      <a href="index.html" class="text-2xl font-extrabold">
-        Auto<span class="text-red-500">Drive</span>
-      </a>
-      <nav class="flex gap-6 font-medium">
-        <a href="index.html" class="hover:text-red-500">Главная</a>
-        <a href="cars.html" class="text-red-500">Автомобили</a>
-        <a href="about.html" class="hover:text-red-500">О салоне</a>
-        <a href="contacts.html" class="hover:text-red-500">Контакты</a>
-      </nav>
-    </div>
+  <header class="sticky top-0 z-10 bg-zinc-900 border-b border-red-600 px-6 md:px-16 py-4 flex flex-col md:flex-row justify-between items-center gap-3">
+    <a href="index.html" class="text-2xl font-bold">Auto<span class="text-red-500">Drive</span></a>
+    <nav class="flex flex-wrap justify-center gap-2 md:gap-4 text-sm md:text-base">
+      <a href="index.html" class="hover:text-red-500">Главная</a>
+      <a href="cars.html" class="text-red-500">Автомобили</a>
+      <a href="services.html" class="hover:text-red-500">Услуги</a>
+      <a href="about.html" class="hover:text-red-500">О салоне</a>
+      <a href="contacts.html" class="hover:text-red-500">Контакты</a>
+    </nav>
   </header>
 
-  <section class="w-full px-6 md:px-16 pt-12 pb-8">
-    <p class="text-red-500 font-semibold uppercase tracking-widest mb-3">Каталог</p>
-    <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Автомобили <span class="text-red-500">в наличии</span></h1>
-    <p class="text-zinc-400 text-lg max-w-3xl">
-      Все машины в нашем салоне в Бельцах проверены и готовы к тест-драйву.
-      Выберите автомобиль и приезжайте посмотреть его вживую.
-    </p>
-  </section>
+  <section class="px-6 md:px-16 py-10">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Автомобили <span class="text-red-500">в наличии</span></h1>
+    <p class="text-zinc-400 text-lg mb-8">Все машины проверены и готовы к тест-драйву.</p>
 
-  <section class="w-full px-6 md:px-16 pb-16">
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid md:grid-cols-3 gap-6">
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg/960px-2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg"
              alt="Toyota RAV4" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Toyota RAV4</h3>
         <p class="text-zinc-400">Кроссовер · 2024 · Гибрид</p>
-        <p class="text-zinc-400 mb-3">Пробег: 0 км</p>
-        <p class="text-2xl font-extrabold text-red-500">32 000 €</p>
+        <p class="text-2xl font-bold text-red-500">32 000 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/960px-2020_Volkswagen_Golf_Style_1.5_Front.jpg"
              alt="Volkswagen Golf" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Volkswagen Golf</h3>
         <p class="text-zinc-400">Хэтчбек · 2023 · Бензин</p>
-        <p class="text-zinc-400 mb-3">Пробег: 12 000 км</p>
-        <p class="text-2xl font-extrabold text-red-500">21 500 €</p>
+        <p class="text-2xl font-bold text-red-500">21 500 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/BMW_G20_%282022%29_IMG_7316_%282%29.jpg/960px-BMW_G20_%282022%29_IMG_7316_%282%29.jpg"
              alt="BMW 3 Series" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">BMW 3 Series</h3>
         <p class="text-zinc-400">Седан · 2024 · Дизель</p>
-        <p class="text-zinc-400 mb-3">Пробег: 0 км</p>
-        <p class="text-2xl font-extrabold text-red-500">45 900 €</p>
+        <p class="text-2xl font-bold text-red-500">45 900 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Skoda_Octavia_IV_liftback_%28cropped%29.jpg/960px-Skoda_Octavia_IV_liftback_%28cropped%29.jpg"
              alt="Skoda Octavia" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Skoda Octavia</h3>
         <p class="text-zinc-400">Лифтбек · 2022 · Дизель</p>
-        <p class="text-zinc-400 mb-3">Пробег: 35 000 км</p>
-        <p class="text-2xl font-extrabold text-red-500">18 900 €</p>
+        <p class="text-2xl font-bold text-red-500">18 900 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_%28IV%29_%E2%80%93_f_05072025.jpg/960px-Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_%28IV%29_%E2%80%93_f_05072025.jpg"
              alt="Hyundai Tucson" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Hyundai Tucson</h3>
         <p class="text-zinc-400">Кроссовер · 2023 · Гибрид</p>
-        <p class="text-zinc-400 mb-3">Пробег: 8 000 км</p>
-        <p class="text-2xl font-extrabold text-red-500">27 400 €</p>
+        <p class="text-2xl font-bold text-red-500">27 400 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/960px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
              alt="Tesla Model 3" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Tesla Model 3</h3>
         <p class="text-zinc-400">Седан · 2024 · Электро</p>
-        <p class="text-zinc-400 mb-3">Пробег: 0 км</p>
-        <p class="text-2xl font-extrabold text-red-500">41 000 €</p>
+        <p class="text-2xl font-bold text-red-500">41 000 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/2025_Kia_Sportage_S_front_only.jpg/960px-2025_Kia_Sportage_S_front_only.jpg"
              alt="Kia Sportage" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Kia Sportage</h3>
         <p class="text-zinc-400">Кроссовер · 2025 · Бензин</p>
-        <p class="text-zinc-400 mb-3">Пробег: 0 км</p>
-        <p class="text-2xl font-extrabold text-red-500">29 900 €</p>
+        <p class="text-2xl font-bold text-red-500">29 900 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-Benz_W206_IMG_6380.jpg/960px-Mercedes-Benz_W206_IMG_6380.jpg"
              alt="Mercedes-Benz C-Class" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Mercedes-Benz C-Class</h3>
         <p class="text-zinc-400">Седан · 2023 · Бензин</p>
-        <p class="text-zinc-400 mb-3">Пробег: 15 000 км</p>
-        <p class="text-2xl font-extrabold text-red-500">43 500 €</p>
+        <p class="text-2xl font-bold text-red-500">43 500 €</p>
       </div>
 
-      <div class="bg-zinc-900 rounded-2xl p-5 flex flex-col hover:ring-2 hover:ring-red-500">
+      <div class="bg-zinc-900 rounded-2xl p-6">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg/960px-Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg"
              alt="Dacia Duster" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
         <h3 class="text-xl font-bold">Dacia Duster</h3>
         <p class="text-zinc-400">Кроссовер · 2024 · Бензин</p>
-        <p class="text-zinc-400 mb-3">Пробег: 0 км</p>
-        <p class="text-2xl font-extrabold text-red-500">19 500 €</p>
+        <p class="text-2xl font-bold text-red-500">19 500 €</p>
       </div>
 
     </div>
   </section>
 
-  <footer class="mt-auto bg-zinc-900 text-zinc-400 text-center py-6">
+  <footer class="bg-zinc-900 text-zinc-400 text-center py-6">
     2026 AutoDrive. Все права защищены.
   </footer>
 
