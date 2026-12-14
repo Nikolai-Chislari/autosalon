@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoDrive — Главная</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col">
+
+  <header class="bg-zinc-900 border-b border-red-600">
+    <div class="w-full px-6 md:px-16 py-4 flex flex-wrap justify-between items-center gap-4">
+      <a href="index.html" class="text-2xl font-extrabold">
+        Auto<span class="text-red-500">Drive</span>
+      </a>
+      <nav class="flex gap-6 font-medium">
+        <a href="index.html" class="text-red-500">Главная</a>
+        <a href="cars.html" class="hover:text-red-500">Автомобили</a>
+        <a href="about.html" class="hover:text-red-500">О салоне</a>
+        <a href="contacts.html" class="hover:text-red-500">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="w-full px-6 md:px-16 py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="text-red-500 font-semibold uppercase tracking-widest mb-3">Автосалон в Бельцах</p>
+      <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+        Найди машину <span class="text-red-500">своей мечты</span>
+      </h1>
+      <p class="text-zinc-400 text-lg mb-6">
+        AutoDrive — автосалон на севере Молдовы. У нас новые и проверенные автомобили
+        с гарантией, честные цены и помощь на каждом шаге: от выбора машины
+        до оформления документов.
+      </p>
+      <ul class="text-zinc-300 text-lg mb-8 space-y-2">
+        <li><span class="text-red-500 font-bold">✓</span> Более 120 автомобилей в наличии</li>
+        <li><span class="text-red-500 font-bold">✓</span> Кредит и рассрочка без первого взноса</li>
+        <li><span class="text-red-500 font-bold">✓</span> Обмен старого авто на новое</li>
+        <li><span class="text-red-500 font-bold">✓</span> Бесплатный тест-драйв в день обращения</li>
+      </ul>
+      <div class="flex flex-wrap gap-4 mb-10">
+        <a href="cars.html" class="bg-red-600 font-bold px-8 py-3 rounded-full hover:bg-red-500">
+          Смотреть автомобили
+        </a>      </div>
+      <div class="flex gap-10">
+        <div>
+          <p class="text-3xl font-extrabold text-red-500">10+</p>
+          <p class="text-zinc-400">лет на рынке</p>
+        </div>
+        <div>
+          <p class="text-3xl font-extrabold text-red-500">3 000+</p>
+          <p class="text-zinc-400">довольных клиентов</p>
+        </div>
+        <div>
+          <p class="text-3xl font-extrabold text-red-500">4.9 ★</p>
+          <p class="text-zinc-400">средняя оценка</p>
+        </div>
+      </div>
+    </div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2021_BMW_M4_Competition_Automatic_3.0_Front.jpg/960px-2021_BMW_M4_Competition_Automatic_3.0_Front.jpg"
+         alt="BMW M4" class="w-full aspect-[3/2] object-cover rounded-3xl border-2 border-red-600">
+  </section>
+
+  <section class="bg-zinc-900 py-16 px-4">
+    <div class="w-full grid gap-6 md:grid-cols-3 text-center">
+      <div class="p-6">
+        <div class="text-4xl mb-3">🛡️</div>
+        <h3 class="text-xl font-bold mb-2">Гарантия 3 года</h3>
+        <p class="text-zinc-400">На все новые автомобили</p>
+      </div>
+      <div class="p-6">
+        <div class="text-4xl mb-3">💳</div>
+        <h3 class="text-xl font-bold mb-2">Кредит от 0%</h3>
+        <p class="text-zinc-400">Одобрение за один день</p>
+      </div>
+      <div class="p-6">
+        <div class="text-4xl mb-3">🔑</div>
+        <h3 class="text-xl font-bold mb-2">Тест-драйв</h3>
+        <p class="text-zinc-400">Бесплатно, в удобное время</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full px-6 md:px-16 py-16">
+    <h2 class="text-3xl font-extrabold mb-8">Популярные <span class="text-red-500">модели</span></h2>
+    <div class="grid gap-6 md:grid-cols-3">
+
+      <div class="bg-zinc-900 rounded-2xl p-6 hover:ring-2 hover:ring-red-500">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg/960px-2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg"
+             alt="Toyota RAV4" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
+        <h3 class="text-lg font-bold">Toyota RAV4</h3>
+        <p class="text-zinc-400 text-sm mb-3">Кроссовер, 2024</p>
+        <p class="text-2xl font-extrabold text-red-500">32 000 €</p>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 hover:ring-2 hover:ring-red-500">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/960px-2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+             alt="Volkswagen Golf" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
+        <h3 class="text-lg font-bold">Volkswagen Golf</h3>
+        <p class="text-zinc-400 text-sm mb-3">Хэтчбек, 2023</p>
+        <p class="text-2xl font-extrabold text-red-500">21 500 €</p>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 hover:ring-2 hover:ring-red-500">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/BMW_G20_%282022%29_IMG_7316_%282%29.jpg/960px-BMW_G20_%282022%29_IMG_7316_%282%29.jpg"
+             alt="BMW 3 Series" class="w-full aspect-[3/2] object-cover rounded-xl mb-4">
+        <h3 class="text-lg font-bold">BMW 3 Series</h3>
+        <p class="text-zinc-400 text-sm mb-3">Седан, 2024</p>
+        <p class="text-2xl font-extrabold text-red-500">45 900 €</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="mt-auto bg-zinc-900 text-zinc-400 text-center py-6">
+    2026 AutoDrive. Все права защищены.
+  </footer>
+
+</body>
+</html>
