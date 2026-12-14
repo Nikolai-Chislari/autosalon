@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoDrive — Контакты</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black text-white">
+
+  <header class="sticky top-0 z-10 bg-zinc-900 border-b border-red-600 px-6 md:px-16 py-4 flex flex-col md:flex-row justify-between items-center gap-3">
+    <a href="index.html" class="text-2xl font-bold">Auto<span class="text-red-500">Drive</span></a>
+    <nav class="flex gap-4">
+      <a href="index.html" class="hover:text-red-500">Главная</a>
+      <a href="cars.html" class="hover:text-red-500">Автомобили</a>
+      <a href="about.html" class="hover:text-red-500">О салоне</a>
+      <a href="contacts.html" class="text-red-500">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="px-6 md:px-16 py-10">
+    <h1 class="text-4xl md:text-5xl font-bold mb-8">Ждём вас <span class="text-red-500">в салоне</span></h1>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <div class="bg-zinc-900 rounded-2xl p-6 text-lg">
+        <p class="flex gap-3 mb-4"><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/map-pin.svg" alt="Адрес" class="w-6 invert"> г. Бельцы, ул. Штефан чел Маре, 10</p>
+        <p class="flex gap-3 mb-4"><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/phone.svg" alt="Телефон" class="w-6 invert"> +37378083747</p>
+        <p class="flex gap-3 mb-4"><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/mail.svg" alt="Почта" class="w-6 invert"> nikolai.khislari@gmail.com</p>
+        <p class="flex gap-3 mb-6"><img src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clock.svg" alt="Время работы" class="w-6 invert"> Пн–Сб: 09:00–19:00, Вс: 10:00–16:00</p>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=27.90%2C47.75%2C27.96%2C47.775&amp;layer=mapnik&amp;marker=47.7617%2C27.9289"
+                class="w-full h-64 rounded-xl"></iframe>
+      </div>
+
+      <form class="bg-zinc-900 rounded-2xl p-6 flex flex-col gap-4"
+            onsubmit="event.preventDefault(); alert('Спасибо! Мы скоро перезвоним.'); this.reset();">
+        <h2 class="text-2xl font-bold">Запись на <span class="text-red-500">тест-драйв</span></h2>
+        <input type="text" placeholder="Ваше имя" required class="bg-zinc-800 rounded-lg px-4 py-3">
+        <input type="tel" placeholder="Телефон" required class="bg-zinc-800 rounded-lg px-4 py-3">
+        <select class="bg-zinc-800 rounded-lg px-4 py-3">
+          <option>Toyota RAV4</option>
+          <option>Volkswagen Golf</option>
+          <option>BMW 3 Series</option>
+          <option>Skoda Octavia</option>
+          <option>Hyundai Tucson</option>
+          <option>Tesla Model 3</option>
+          <option>Kia Sportage</option>
+          <option>Mercedes-Benz C-Class</option>
+          <option>Dacia Duster</option>
+        </select>
+        <textarea rows="4" placeholder="Комментарий" class="bg-zinc-800 rounded-lg px-4 py-3"></textarea>
+        <button type="submit" class="bg-red-600 font-bold py-3 rounded-full hover:bg-red-500">Записаться</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="bg-zinc-900 text-zinc-400 text-center py-6">
+    2026 AutoDrive. Все права защищены.
+  </footer>
+
+</body>
+</html>
